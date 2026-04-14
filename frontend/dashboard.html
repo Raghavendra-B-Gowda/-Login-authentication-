@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard — AuthApp</title>
+    <meta name="description" content="Your personal AuthApp dashboard.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Dashboard Navbar -->
+    <nav class="dashboard-nav">
+        <div class="nav-content">
+            <div class="nav-brand">
+                <div class="nav-brand-icon">
+                    <!-- Shield Check Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        <path d="m9 12 2 2 4-4"></path>
+                    </svg>
+                </div>
+                <h2>AuthApp</h2>
+            </div>
+            <button id="btn-logout" class="btn-logout">
+                <!-- Logout Icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                    <polyline points="16 17 21 12 16 7"></polyline>
+                    <line x1="21" x2="9" y1="12" y2="12"></line>
+                </svg>
+                Logout
+            </button>
+        </div>
+    </nav>
+
+    <!-- Dashboard Main Content -->
+    <main class="dashboard-content">
+
+        <!-- Welcome Banner -->
+        <section class="welcome-section">
+            <h1 id="welcome-heading">Welcome back! 👋</h1>
+            <p id="welcome-subtext">You are securely logged in. Here's your account overview.</p>
+        </section>
+
+        <!-- Info Cards -->
+        <div class="info-grid">
+
+            <!-- Profile Card -->
+            <div class="info-card">
+                <div class="info-card-header">
+                    <div class="info-card-icon blue">
+                        <!-- User Icon -->
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </div>
+                    <h3>Profile Information</h3>
+                </div>
+                <div class="info-item">
+                    <span class="label">Full Name</span>
+                    <span class="value" id="user-name">—</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Email</span>
+                    <span class="value" id="user-email">—</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">User ID</span>
+                    <span class="value" id="user-id">—</span>
+                </div>
+            </div>
+
+            <!-- Account Card -->
+            <div class="info-card">
+                <div class="info-card-header">
+                    <div class="info-card-icon green">
+                        <!-- Shield Icon -->
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    <h3>Account Security</h3>
+                </div>
+                <div class="info-item">
+                    <span class="label">Status</span>
+                    <span class="value">
+                        <span class="status-badge active">
+                            <span class="status-dot"></span>
+                            Active
+                        </span>
+                    </span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Member Since</span>
+                    <span class="value" id="user-joined">—</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Authentication</span>
+                    <span class="value">JWT Token</span>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
